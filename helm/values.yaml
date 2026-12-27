@@ -1,10 +1,12 @@
-repliCount: 2
-image: 
-  repositoy: 147956724891.dkr.ecr.ap-south-1.amazonaws.com/eks-flask-app
-  tag: latest
-  pullpolicy: Always
 
-Service:
+replicaCount: 2
+
+image:
+  repository: 147956724891.dkr.ecr.ap-south-1.amazonaws.com/eks-flask-app
+  tag: latest
+  pullPolicy: Always
+
+service:
   type: LoadBalancer
   port: 80
   targetPort: 5000
